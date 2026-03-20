@@ -1,0 +1,25 @@
+{
+  "name": "site-block-extension",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/popup.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/popup.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roby405/site-block-extension.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roby405/site-block-extension/issues"
+  },
+  "homepage": "https://github.com/roby405/site-block-extension#readme",
+  "description": "",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}

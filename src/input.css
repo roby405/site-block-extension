@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+    --color-accent: var(--accent);
+    --color-blocked: var(--blocked);
+    --color-allowed: var(--allowed);
+}
+
+:root {
+    --primary: #a2beeb;
+    --secondary: #88a6e6;
+    --accent: #24d3c4;
+    --blocked: #ff5656;
+    --allowed: #6bff6b;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #202430;
+        --secondary: #2f4670;
+        --accent: #13686b;
+        --blocked: #d82323;
+        --allowed: #0ebb0e;
+    }
+}
